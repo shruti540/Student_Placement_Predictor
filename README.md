@@ -126,12 +126,6 @@ Run all the cells to train the model and generate predictions.
 * Create a web application for placement prediction.
 * Add a user-friendly dashboard.
 
-## 👩‍💻 Author
-
-**Your Name**
-
-B.E. Artificial Intelligence & Data Science
-
 ## ⭐ Conclusion
 
 The **Student Placement Predictor** demonstrates how Machine Learning can be used to analyze student data and predict placement outcomes. It provides practical experience in data preprocessing, visualization, model training, and prediction.
